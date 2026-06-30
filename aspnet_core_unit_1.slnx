@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="aspnet_core_unit_1.UnitTests/aspnet_core_unit_1.UnitTests.csproj" Id="d3b151ef-0148-47a2-ab8c-47944d1fa10e" />
+  <Project Path="aspnet_core_unit_1/aspnet_core_unit_1.csproj" />
+</Solution>
